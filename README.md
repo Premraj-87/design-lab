@@ -1,16 +1,48 @@
-# React + Vite
+# Design Lab
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and creative UI/UX design showcase website built with React and TailwindCSS, focused on clean aesthetics, smooth interactions, and modern design principles.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Live Demo
 
-## React Compiler
+https://design-lab-phi.vercel.app/
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Modern and minimal landing page design  
+- Responsive layout for all screen sizes  
+- Smooth UI animations and transitions  
+- Clean typography and spacing system  
+- Component-based React architecture  
+- Focus on UI/UX presentation and visual hierarchy  
+- Optimized performance for fast loading  
+
+---
+
+## Tech Stack
+
+React.js  
+Tailwind CSS  
+JavaScript (ES6+)  
+Vercel (Deployment)  
+
+---
+
+## Project Overview
+
+Design Lab is a creative frontend project that focuses on modern UI/UX presentation. It is designed to showcase design aesthetics, layout systems, and frontend animation techniques in a clean and structured way.
+
+The goal of this project is to demonstrate strong design sense, visual balance, and responsive interface building skills.
+
+---
+
+## Getting Started
+
+```bash
+git clone https://github.com/your-username/design-lab.git
+cd design-lab
+npm install
+npm run dev
